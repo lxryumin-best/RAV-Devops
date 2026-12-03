@@ -26,6 +26,15 @@ Vikunja stays the ticket archive. The lists are still separate, and I do not mix
 
 The dashboard is an MVP on Docker, reachable from the LAN only. First I need to know whether it is needed at all.
 
+{{< rawhtml >}}
+<div class="custom-gallery" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 15px; margin: 2rem 0; align-items: start;">
+  <a href="/posts/03122026_session_without_commit/cover.png" target="_blank"><img src="/posts/03122026_session_without_commit/cover.png" alt='Cream background. Large orange numerals "3–4" over the words "sessions a night", then a black headline: "By morning — no memory of it." A pale orange strip at the bottom reads "A session ends with a commit."' style="width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: contain; border-radius: 8px; background: #f7f5f0; box-shadow: 0 4px 6px rgba(0,0,0,0.1);" loading="lazy"></a>
+  <a href="/posts/03122026_session_without_commit/slide-01.png" target="_blank"><img src="/posts/03122026_session_without_commit/slide-01.png" alt='Headline "Commit is automatic. Closing is mine." A grey panel labelled SYSTEM holds the word "Commit" with the note "written for every session, no manual step". An arrow leads to an orange outlined panel labelled HUMAN holding "Closing" with the note "confirmed by me, in words, not a command". Below: "No commit — the session stays open."' style="width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: contain; border-radius: 8px; background: #f7f5f0; box-shadow: 0 4px 6px rgba(0,0,0,0.1);" loading="lazy"></a>
+  <a href="/posts/03122026_session_without_commit/slide-02.png" target="_blank"><img src="/posts/03122026_session_without_commit/slide-02.png" alt='A large orange "2" beside the words "answers, no filler". Two ruled rows follow: "What was done" with the note "the change itself", and "How it was done" with the note "the path that got there". The last line reads "No filler in the note."' style="width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: contain; border-radius: 8px; background: #f7f5f0; box-shadow: 0 4px 6px rgba(0,0,0,0.1);" loading="lazy"></a>
+  <a href="/posts/03122026_session_without_commit/slide-03.png" target="_blank"><img src="/posts/03122026_session_without_commit/slide-03.png" alt='Headline "What the dashboard counts". Three stacked counter cards: "Total sessions", "Unclosed sessions" (highlighted in orange, note "unclosed means: go back to it"), and "Open tickets · Vikunja". Under them: "Sessions and tickets stay apart for now." Footer: "MVP on Docker · LAN only · counts, not a product".' style="width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: contain; border-radius: 8px; background: #f7f5f0; box-shadow: 0 4px 6px rgba(0,0,0,0.1);" loading="lazy"></a>
+</div>
+{{< /rawhtml >}}
+
 **The Takeaway (Business Value):**
 I wrote the rule down the same day. Whether it holds over months is untested.
 
