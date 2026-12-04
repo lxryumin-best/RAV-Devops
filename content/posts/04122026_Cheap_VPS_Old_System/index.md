@@ -4,6 +4,11 @@ date: 2026-12-04T21:30:00+03:00
 draft: false
 description: "How to choose a VPS that runs nested virtualization for an old Debian 9 guest: a 3-day test, a phone-number check, and why the price should come last."
 tags: ["VPS", "Nested Virtualization", "Debian 9", "Linux Hosting", "Hosting Providers"]
+image_alts:
+  cover.jpg: "Cover: a VPS runs, your VM might not — a plan is not a guarantee for nested virtualization."
+  slide-01.jpg: "Nested virtualization: a VPS inside a provider hypervisor that would run a Debian 9 VM inside it."
+  slide-02.jpg: "A 3-day VPS trial to test whether the second VM boots."
+  slide-03.jpg: "Compatibility, then the test, then the price — price is the last filter when choosing a VPS."
 ---
 
 **The Context (Business Challenge / Problem):**
