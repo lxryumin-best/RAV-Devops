@@ -25,7 +25,7 @@ Software lined up: driver, queue, 10 jobs waiting. Physics did not.
 
 On site, the cause was simple. The USB Type-C cable sat in the RJ-45 port, where the network cable belongs. The plug held. A levered cover hid the port, so by touch there was no difference and the cable went in blind. Electrically it shorted the RJ-45 contacts. Nothing broke: the port and the printer survived.
 
-I opened the cover and moved the cable one port up, into the right socket. Printing started.
+I opened the cover and moved the cable to the port above, into the right socket. Printing started.
 
 What to check next time:
 
